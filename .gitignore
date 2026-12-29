@@ -1,9 +1,17 @@
+# Env files
 .env
 .env.prod
 .env.dev
 
+# Generated files
 __pycache__
 *.session
 *.session-journal
 temp_media
+
+# Virtual environments
+venv/
+.venv/
+
+# Key pem
 ellen-joe-bot-keypair.pem
